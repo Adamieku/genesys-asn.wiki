@@ -86,7 +86,15 @@ Namiot **Azira An-Nur al’Tharim** na Święcie Konia jest uosobieniem bogactwa
 
 Namiot Aziry emanuje aurą władzy, tajemnicy i niebezpieczeństwa, przyciągając zarówno ciekawskich, jak i osoby szukające pomocy u jednej z najpotężniejszych postaci w świecie. Pomimo swojego przepychu i elegancji, atmosfera jest chłodna i pełna rezerwy, odzwierciedlając naturę samej Aziry – pełną ukrytych celów i przedwiecznych mocy.
 
+### proporce
 
+Symbol Żywiołu Powietrza – Złoty, spiralny symbol wiatru, przypominający falujące chmury. Wyhaftowany subtelnie, niemal jak unoszący się w powietrzu rysunek. Oznacza dominację Aziry nad żywiołem powietrza i jej zdolność do manipulowania wiatrami.
+
+Symbol Żywiołu Wody – Srebrny, wijący się symbol przypominający rzekę lub falę, przedstawiony w eleganckiej, płynnej formie. Symbolizuje jej kontrolę nad wodą oraz nad odwróconymi wodospadami i potężnymi deszczami.
+
+Symbol Księżyca i Gwiazd – Na jednym z proporców widnieje stylizowany półksiężyc otoczony drobnymi gwiazdami, symbolizujący tajemniczość i związek Aziry z kosmicznymi mocami oraz przedwiecznym pochodzeniem. Księżyc symbolizuje też jej ukrywanie prawdziwej tożsamości.
+
+Złota Strzała – Na jednym z mniejszych proporców znajduje się symbol złotej strzały, symbolizujący jej precyzję w manipulacji zarówno magią, jak i politycznymi intrygami. Strzała może również być metaforą jej ambicji dążenia do celu bez względu na przeszkody.
 
 
 ## Tagi
