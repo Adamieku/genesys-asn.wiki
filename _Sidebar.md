@@ -16,7 +16,7 @@
 
 ## NPC / Ludzie
 - **Krytyczni:
-  - [Azira An-Nur al’Tharim] (azira‐an‐nur‐al‐tharim.md)
+  - [Azira An-Nur al’Tharim](azira‐an‐nur‐al‐tharim.md)
 
 
 - **Postacie z Jarnorr**
