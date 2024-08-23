@@ -43,9 +43,11 @@ Azira jest mistrzynią magii powietrza i wody, a jej zdolności pozwalają jej k
 
 ## Interakcja z Graczami
 
-Azira będzie głównym przeciwnikiem graczy, choć początkowo może się wydawać ich sojuszniczką. Jest subtelną manipulatorką, która będzie wykorzystywać bohaterów do swoich celów, oferując im pomoc, wiedzę czy nawet potężne artefakty. Dopiero z czasem gracze odkryją jej prawdziwe intencje.
+Azira będzie głównym przeciwnikiem graczy, choć początkowo może się wydawać ich sojuszniczką. Jest subtelną manipulatorką, która będzie wykorzystywać bohaterów do swoich celów, oferując im pomoc, wiedzę czy nawet potężne artefakty. Dopiero z czasem gracze odkryją jej prawdziwe intencje.  
 
-- **Pierwsze spotkanie**: Azira może pojawić się w eleganckim otoczeniu podczas uczty w jednym z miast Zarahanu, na przykład w [Al-Jasira al-Tair](al-jasira-al-tair.md). Będzie uprzejma i pomocna, oferując bohaterom kluczowe informacje dotyczące ich misji, nie zdradzając jednak swojej prawdziwej tożsamości.
+- **Pierwsze spotkanie**: Azira może pojawić się w eleganckim otoczeniu podczas uczty w jednym z miast Zarahanu, na przykład w [Al-Jasira al-Tair](al-jasira-al-tair.md). Będzie uprzejma i pomocna, oferując bohaterom kluczowe informacje dotyczące ich misji, nie zdradzając jednak swojej prawdziwej tożsamości. --> święto konia
+
+- **Misja: eksploracja Kurchanów /link/, w poszukiwaniu /gwiedznych wrót/ oczywiscie nie powie -> pretekst....
   
 - **Manipulacja**: Bohaterowie mogą być wciągnięci w jej plany, wykonując misje, które mają na celu zebranie magicznych artefaktów, nieświadomi, że służą jej celom zdobycia potęgi.
 
