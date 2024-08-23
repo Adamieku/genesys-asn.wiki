@@ -4,6 +4,8 @@
 **Przywódca**: [Sain Bain](sain-bain.md)  
 **Znani członkowie**: [Chingis Sokole Oko](chingis-sokole-oko.md), zwiadowca
 
+
+
 ## Opis
 Klan Altan Sum jest znany z mistrzostwa w łucznictwie. Ich wojownicy to doskonali strzelcy, którzy poruszają się sprawnie na koniach. Klan jest jednym z najstarszych w Jarnorr, o wielkiej dumie i tradycjach, związany z legendami o duchach przodków.
 
