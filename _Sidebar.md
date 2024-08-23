@@ -1,7 +1,7 @@
 # Spis Treści
 
 ## Istotne wydażenia
-- **[Święto konia](swieto‐konia.md)
+- **[Święto konia](swieto‐konia.md)**
 
 ## Geografia / Lokalizacje
 - **[Jarnorr](jarnorr.md)**
