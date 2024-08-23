@@ -59,6 +59,36 @@ Azira będzie głównym przeciwnikiem graczy, choć początkowo może się wydaw
   
 - **Zasłona Tajemnicy**: Azira zawsze zakrywa dolną część twarzy, co symbolizuje jej wewnętrzną tajemnicę i nienamacalną tożsamość.
 
+
+# Namiot Azira An-Nur al’Tharim na Święcie Konia
+
+Namiot **Azira An-Nur al’Tharim** na Święcie Konia jest uosobieniem bogactwa, tajemnicy i magii, które otaczają jej postać. Wyraźnie wyróżnia się wśród innych obozów, przyciągając uwagę swoją elegancją i nietypowym stylem.
+
+## Zewnętrzny Wygląd
+- **Kolory**: Namiot wykonany jest z jedwabnych, połyskliwych materiałów w odcieniach głębokiego błękitu, srebra i złota. Górna część namiotu jest przystrojona w haftowane symbole żywiołów wody i powietrza, subtelnie podkreślające magiczne moce Aziry.
+- **Kształt i Konstrukcja**: Namiot ma wysoki, strzelisty kształt, przypominający pałacowe kopuły. Jego wielkość przewyższa standardowe namioty, co dodatkowo sugeruje wysoką rangę właścicielki. Na szczycie namiotu znajdują się lekkie proporce, które poruszają się niemal magicznie na najmniejszym podmuchu wiatru.
+- **Detale**: Wejście do namiotu strzeżone jest przez dwóch strażników w bogatych szatach, a nad samym wejściem wisi wytworny baldachim ozdobiony kryształami i dzwoneczkami, które delikatnie dzwonią przy wietrze, dodając eterycznego charakteru.
+
+## Wnętrze
+- **Wystrój**: Wnętrze namiotu to uczta dla zmysłów. Ściany są wyłożone jedwabnymi, zdobionymi draperiami w odcieniach srebra i błękitu, a na podłodze rozłożone są miękkie dywany tkane ze wzorami przedstawiającymi chmury i morskie fale. Atmosfera jest przytulna, ale pełna przepychu.
+- **Meble**: Niskie, drewniane stoliki ozdobione złotymi inkrustacjami stoją w centrum namiotu, otoczone licznymi poduszkami i siedziskami pokrytymi jedwabiem. Na stolikach znajdują się delikatne naczynia pełne daktyli, owoców granatu, fig, a także złote kielichy z wybornym winem i aromatycznymi napojami.
+- **Oświetlenie**: Namiot oświetlają wiszące lampiony z matowego szkła, które rzucają subtelne, nieco tajemnicze światło. W rogach namiotu unoszą się smużki zapachu kadzideł – aromaty jaśminu i egzotycznych ziół wypełniają przestrzeń, wprowadzając gości w lekko transowy, uspokajający nastrój.
+
+## Elementy Magiczne
+- **Magiczne Aury**: W powietrzu unosi się lekka, niemal niewidoczna mgiełka, która wydaje się reagować na obecność Aziry. Światło w namiocie faluje delikatnie, jakby pod wpływem jej woli, co tylko potęguje atmosferę tajemnicy. 
+- **Duchy**: Namiot jest subtelnie strzeżony przez duchy powietrza i wody, które dyskretnie krążą wokół, gotowe do działania na zawołanie. Czasami można zauważyć lekkie, niewidzialne podmuchy powietrza, które poruszają zasłonami lub delikatnie unoszą leżące na stole kwiaty.
+
+## Symbolika i Detale
+- **Zasłony**: Wejście do prywatnej części namiotu oddzielają zasłony w odcieniach srebra, ozdobione wizerunkami gwiazd, księżyca i chmur, które wydają się poruszać pod wpływem delikatnych podmuchów. Zasłony symbolizują związek Aziry z żywiołami powietrza i wody.
+- **Kącik Rytualny**: W jednym z kątów namiotu znajduje się ukryty ołtarz, na którym ustawione są kryształy oraz misternie rzeźbione amulety. Tam Azira przeprowadza swoje tajemnicze rytuały, nierzadko związane z manipulacją żywiołami lub kontaktowaniem się z ifrytami.
+
+---
+
+Namiot Aziry emanuje aurą władzy, tajemnicy i niebezpieczeństwa, przyciągając zarówno ciekawskich, jak i osoby szukające pomocy u jednej z najpotężniejszych postaci w świecie. Pomimo swojego przepychu i elegancji, atmosfera jest chłodna i pełna rezerwy, odzwierciedlając naturę samej Aziry – pełną ukrytych celów i przedwiecznych mocy.
+
+
+
+
 ## Tagi
 - `postać`
 - `vilian`
