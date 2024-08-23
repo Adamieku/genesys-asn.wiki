@@ -15,6 +15,10 @@
   - [Al-Kamar al-Muqallab (Miasto Odwróconego Księżyca)](al-kamar-al-muqallab.md)
 
 ## NPC / Ludzie
+- **Krytyczni:
+  - [Azira An-Nur al’Tharim] (azira‐an‐nur‐al‐tharim.md)
+
+
 - **Postacie z Jarnorr**
   - [Sain Bain (Wódz Altan Sum)](sain-bain.md)
   - [Temur Czarny Kieł (Wódz Khar Böröön)](temur-czarny-kiel.md)
