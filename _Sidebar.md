@@ -2,7 +2,7 @@
 
 ## Istotne wydażenia
 - **[Święto konia](swieto‐konia.md)**
-- **[Intro][intro.md)**
+- **[Intro](intro.md)**
 
 ## Geografia / Lokalizacje
 - **[Jarnorr](jarnorr.md)**
