@@ -4,6 +4,7 @@
 - **[Święto konia](swieto‐konia.md)**
 - **[Intro](intro.md)**
 - **[Scene 1 - spotkanie na stepie](scene1.md)**
+- **[Scene 2 - pierwsze spojrzenie na święto konia](scene2.md)**
 
 ## Geografia / Lokalizacje
 - **[Jarnorr](jarnorr.md)**
