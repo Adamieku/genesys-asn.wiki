@@ -46,7 +46,7 @@
 - **[Klan Shar Khatan (Szare Piaski)](klan-shar-khatan.md)**
 
 ## Przedmioty
-*(Tu można dodać w przyszłości artefakty, magiczne przedmioty, broń itp.)*
+- **[Zwierzęta Jarnorr](animals.md)**
 
 ## Postacie Graczy
 *(Tu można umieścić karty postaci graczy)*
