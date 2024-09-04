@@ -1,6 +1,6 @@
 # Spis Treści
 
-## Istotne wydażenia
+## Istotne wydarzenia
 - **[Święto konia](swieto‐konia.md)**
 - **[Intro](intro.md)**
 - **[Scene 1 - spotkanie na stepie](scene1.md)**
@@ -21,7 +21,7 @@
   - [Al-Kamar al-Muqallab (Miasto Odwróconego Księżyca)](al-kamar-al-muqallab.md)
 
 ## NPC / Ludzie
-- **Krytyczni:
+- **Krytyczni:**
   - [Azira An-Nur al’Tharim](azira‐an‐nur‐al‐tharim.md)
 
 
