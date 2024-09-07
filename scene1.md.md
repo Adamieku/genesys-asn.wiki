@@ -58,3 +58,39 @@ Jeśli gracze próbują nawiązać kontakt w sposób bardziej pragmatyczny, nego
 - **Gracze akceptują zaproszenie**: Po krótkiej rozmowie bohaterowie dołączają do karawany. Mogą odpocząć w obozie, nawiązać relacje z NPC-ami, dowiedzieć się więcej o klanie **[Khöökh Gazar](klan-khookh-gazar.md)** i przygotować się na **Święto Konia**.
   
 - **Gracze proponują wymianę**: Jeśli gracze zaoferują usługi w zamian za zapasy, mogą zostać poproszeni o pomoc w naprawie jednego z wozów lub poprowadzenie grupy przez trudniejszy teren.
+
+
+
+# Spotkanie na stepie
+
+Wojownicy z Klan Khöökh Gazar
+
+Klan **Khöökh Gazar**, znany ze swoich pasterzy i rzemieślników, posiada także grupę elitarnych wojowników, którzy stoją na straży ich ziem i tradycji. Choć klan unika konfliktów, ich wojownicy są mistrzami w sztuce obrony i walki na stepach, co czyni ich godnymi przeciwnikami.
+
+## 1. **Batu Modry Kieł**
+
+**Opis**: Batu to doświadczony wojownik, znany z umiejętności walki na koniu i perfekcyjnego posługiwania się włócznią. Jego przydomek, "Modry Kieł", pochodzi od niebieskiej chusty, którą zawsze nosi na ramieniu, a także od precyzji, z jaką zadaje ciosy swoim przeciwnikom. Jest średniego wzrostu, dobrze zbudowany, o ciemnych włosach i ostrym, przenikliwym spojrzeniu.
+
+**Wygląd**: Batu nosi lekką, skórzaną zbroję zdobioną symbolami klanu **Khöökh Gazar**, z niebieskimi haftami przedstawiającymi falujące trawy i gwiazdy. Zawsze ma przy sobie długą włócznię oraz łuk, a jego koń, przyozdobiony prostymi, ale eleganckimi akcesoriami, jest równie wytrzymały jak on.
+
+**Charakter**: Batu jest opanowany, lojalny i zdeterminowany, by chronić swój klan przed wszelkimi zagrożeniami. Choć unika niepotrzebnych walk, kiedy nadejdzie czas, walczy bez litości i z doskonałą precyzją. Jest lojalnym towarzyszem, zawsze gotów stanąć w obronie swoich ludzi, ale w sercu skrywa marzenie o spokojniejszym życiu.
+
+---
+
+## 2. **Togor Błękitny Wiatr**
+
+**Opis**: Togor, znany jako "Błękitny Wiatr", to młody i szybki wojownik, którego zwinność na polu bitwy jest legendarna. Zawsze dosiada najszybszych koni klanu i znany jest z mistrzostwa w łucznictwie. Jego przydomek odzwierciedla jego zdolność do szybkiego przemieszczania się i atakowania z zaskoczenia, niczym wiatr na stepach.
+
+**Wygląd**: Togor nosi lekką, skórzaną zbroję z błękitnymi detalami, a jego łuk i kołczan pełen strzał zawsze są gotowe do użycia. Jego koń, którego sierść ma rzadki odcień błękitu, jest równie zwinny jak jego jeździec. Togor ma krótkie, jasne włosy i jasne, stalowe oczy, które zawsze śledzą pole bitwy z niesamowitą koncentracją.
+
+**Charakter**: Togor jest szybki, nie tylko fizycznie, ale i umysłowo. Jego spryt oraz umiejętność planowania taktycznego sprawiają, że często jest wykorzystywany jako zwiadowca i szpieg. Jego pewność siebie graniczy czasami z brawurą, ale jego lojalność wobec klanu nigdy nie była podważana. Ceni wolność i prędkość, marząc o dniu, kiedy świat przestanie być zagrożeniem dla jego ukochanych stepów.
+
+---
+
+## Tagi
+- `wojownik`
+- `klan`
+- `jarnorr`
+- `khookh gazar`
+- `lojalność`
+- `walka na stepach`
