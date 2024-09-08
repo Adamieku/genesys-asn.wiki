@@ -6,6 +6,7 @@
 - **[Scene 1 - spotkanie na stepie](scene1.md)**
 - **[Scene 1a - spotkanie z Ernede](scene1a.md)**
 - **[Scene 2 - pierwsze spojrzenie na święto konia](scene2.md)**
+- **[Scene 3 - Spotkanie z Księżniczką Azirą An-Nur al’Tharim]()**
 
 ## Geografia / Lokalizacje
 - **[Jarnorr](jarnorr.md)**
