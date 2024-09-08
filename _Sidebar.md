@@ -1,6 +1,6 @@
 # Spis Treści
 
-## Istotne wydarzenia
+## Istotne wydarzenia / Sceny
 - **[Święto konia](swieto‐konia.md)**
 - **[Intro](intro.md)**
 - **[Scene 1 - spotkanie na stepie](scene1.md)**
