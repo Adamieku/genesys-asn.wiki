@@ -1,0 +1,13 @@
+# Zbliżenie do Kurhanów
+
+Na rozległym, dzikim stepie, gdzie wiatr bezustannie targa wysoką trawą, horyzont zaczyna się zmieniać. Na tle ponurego, poszarpanego nieba, ledwie dostrzegalne w oddali, wznoszą się mroczne sylwetki starożytnych kurhanów – ciche pomniki innej, zapomnianej epoki. Są niczym wyspy zaginionego świata, które czas, piasek i trawa próbowały pochłonąć przez tysiąclecia, ale nie zdołały. 
+
+Wiatr przybiera na sile, zawodząc wśród traw, jakby niósł ze sobą odległe, niewypowiedziane pieśni tych, którzy zostali pochowani w tych pradawnych grobowcach. Każdy powiew zdaje się przynosić nie tylko chłód, ale i echo zapomnianej mocy. **Kurhany**, masywne i ponure, strzegą tajemnic sprzed tysiącleci – zagadkowe kamienne symbole, które z oddali wydają się niepokojąco znajome, zaczynają ożywać w umysłach bohaterów.
+
+Z lotu ptaka, patrząc na ten pejzaż, widzimy ich – **bohaterowie** zmierzają ku tym pradawnym konstrukcjom, otoczeni falującą trawą, która szumi niczym odległy ocean. Ich sylwetki, choć niewielkie na tle ogromnych kurhanów, niosą w sobie ciężar tego, co ma się wydarzyć. Każdy krok przybliża ich do miejsca, które pamięta echa starożytnych bitew, zaklęć i cieni dawnych władców, pochowanych z nieopisanym bogactwem, ale i z niewypowiedzianymi zagrożeniami.
+
+Gdy zbliżają się do kurhanów, monumentalne kamienie wyłaniają się z trawy. **Wejście do jednego z kurhanów** – ciemne, wąskie, wciąż nienaruszone – otwiera przed nimi ziejącą pustką, która zdaje się wciągać samą duszę. Kamienne obeliski wokół wejścia są wyryte starożytnymi symbolami, które wieki temu mogły stanowić magiczną ochronę, a może tylko ostrzeżenie dla tych, którzy ośmielą się wejść. Ostre, wyraźne linie rzeźb przypominają pradawne języki, już dawno zapomniane przez ludzkość, ale teraz – w tej chwili – zdają się przemawiać.
+
+Kamera zbliża się na twarze **bohaterów** – wiatr uderza im w twarze, rozwiewa włosy i peleryny. Ich oczy lśnią, pełne czujności i niepokoju. Wiedzą, że przed nimi leży miejsce pełne mrocznych tajemnic, że za tymi kamiennymi ścianami mogą czaić się duchy, cienie dawnych władców, które nie zapomniały swojego gniewu. I choć nad stepem unosi się złowieszcze milczenie, coś wyraźnie wisi w powietrzu – coś, czego nie widać, ale można poczuć na skórze.
+
+Zbliżają się do wejścia. Wydaje się, że kurhan sam ich wzywa, że to miejsce od wieków czekało na ten moment, by raz jeszcze ożyła jego historia. To nie jest już zwykła podróż. To stąpanie po ziemi, która pamięta moce tak wielkie, że czas nie zdołał ich zatrzeć. Wszyscy to czują – ciemność nie jest odległa, ale tak bliska, że niemal można ją dotknąć. Każdy z bohaterów wie, że to, co za chwilę odkryją, może zmienić wszystko.
