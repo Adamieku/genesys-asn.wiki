@@ -1,23 +1,45 @@
-# **Witaj w Świecie Jarnorr i Zarahanu**  
-**Epicka podróż w świecie Genesys RPG czeka!**
+# Kroniki Jarnorr - Ekspedycja Badawcza
 
-Przenieś się do niezwykłego świata pełnego magii, potężnych klanów, starożytnych tajemnic i kosmicznych istot. W tej wyjątkowej kampanii RPG, osadzonej w systemie **Genesys**, odkryjesz nie tylko bezkresne stepy Jarnorr, gdzie dumni jeźdźcy walczą o honor i przetrwanie, ale także mistyczne oazy Zarahanu, gdzie potężni magowie manipulują żywiołami i ifrytami.
+> **Ostrzeżenie**: Materiał zawarty na tej stronie przeznaczony jest wyłącznie dla Mistrza Gry. Gracze biorący aktywny udział w kampanii – **Kurz**, **Nik** i **Alt** – nie powinni go czytać, aby nie zdradzić sobie niespodzianek fabularnych oraz kluczowych informacji.
 
 ---
 
-## **Co znajdziesz na tej wiki?**
-- **Geografia i Lokacje**: Poznaj szczegółowe opisy krain takich jak [Jarnorr](jarnorr.md) – królestwo wolnych jeźdźców, oraz [Zarahan](zarahan.md) – ziemię pełną latających miast i magii elementarnej.
+## Wprowadzenie
+
+Witaj w kronikach pełnych przygód, tajemnic i niebezpieczeństw, osadzonych w dzikim i rozległym świecie **Jarnorr**. Kampania **"Ekspedycja Badawcza"** śledzi losy trójki bohaterów – **Kurza**, badacza roślin z magicznego archipelagu Voldrak; **Nika**, żołnierza najemnika z technologicznej Gandalii, który skrywa swoją tożsamość; oraz **Alta**, rzemieślnika i terminatora z Da Vinci Heights, wyruszającego na podróż swojego życia. Razem wyruszą na nieznane tereny, gdzie starożytne legendy przeplatają się z surową rzeczywistością stepów.
+
+Pod przewodnictwem Mistrza Gry bohaterowie przemierzają stepy, walczą o przetrwanie i odkrywają tajemnice dawnych cywilizacji, handlują z klanami i wchodzą w interakcje z niezwykłymi postaciami – od potężnych wojowników po tajemniczych rzemieślników i szamanów.
+
+---
+
+## Co znajdziesz na tej wiki?
+
+Ta wiki jest skarbnicą wiedzy o świecie **Jarnorr**, jego mieszkańcach, klanach, zwierzętach i magii. Znajdziesz tu opisy kluczowych postaci, miejsc i wydarzeń, które kształtują fabułę kampanii:
+
+- **Geografia i Klanowa Struktura**: Odkryj różnorodne krainy Jarnorr – od rozległych stepów zamieszkanych przez koczownicze klany, po tajemnicze góry i starożytne ruiny. Poznaj struktury i tradycje klanów, takich jak **[Khöökh Gazar](klan-khookh-gazar.md)** czy **[Shar Khatan](klan-shar-khatan.md)**.
   
-- **Klany i Narody**: Odkryj potężne klany, które kształtują losy świata, jak np. [Klan Altan Sum](klan-altan-sum.md) i [Klan Khar Böröön](klan-khar-boroon.md).
+- **Postacie**: Dowiedz się więcej o kluczowych bohaterach niezależnych, takich jak tajemnicza rzemieślniczka **[Erdene Złota Dłoń](erdene-zlota-dlon.md)**, duchowa przewodniczka **[Narantuyaa Błysk Gwiazd](narantuyaa-blysk-gwiazd.md)** czy mroczna przywódczyni klanu **[Alda Czarne Serce](alda-czarne-serce.md)**.
 
-- **Postacie**: Przeczytaj o kluczowych NPC-ach, takich jak tajemnicza i niebezpieczna [Azira An-Nur al’Tharim](azira-an-nur-al-tharim.md), która ma własne, mroczne cele.
+- **Magia i Rzemiosło**: Poznaj unikalne sposoby, w jakie klany wykorzystują magię i sztukę rzemiosła, by przetrwać na stepach. Dowiedz się, jak powstają amulety ochronne i jakie starożytne techniki są wykorzystywane do tworzenia artefaktów.
 
-- **Święta i Zwyczaje**: Zajrzyj do opisu **[Święta Konia](swieto-konia.md)** – najważniejszego wydarzenia w Jarnorr, gdzie klany rywalizują w widowiskowych zawodach.
-
-- **Magia i Przedwieczne Istoty**: Poznaj przedwieczne duchy, ifryty i potężnych magów, którzy kształtują bieg historii.
+- **Bestiariusz i Zwierzęta Hodowlane**: Od potężnych koni, które są sercem każdego klanu, po magiczne stworzenia zamieszkujące te ziemie – odkryj bogactwo fauny stepów Jarnorr i rolę, jaką odgrywają w koczowniczym życiu.
 
 ---
 
-### **Rozpocznij swoją przygodę!**  
-Wejdź głębiej w świat Genesys RPG, odkrywaj szczegóły, które ożywią Twoje sesje i daj się porwać opowieści pełnej przygód, intryg i starożytnej magii. W tej wiki znajdziesz wszystko, co potrzebne, aby w pełni zrozumieć i wciągnąć się w niezwykły świat Jarnorr i Zarahanu.
+## Cel kampanii
 
+Kampania **"Kroniki Jarnorr - Ekspedycja Badawcza"** to podróż nie tylko przez krainy pełne dzikiej natury, ale także przez historię, kulturę i magię. Bohaterowie muszą nie tylko przetrwać, ale też odkryć starożytne tajemnice, które mogą odmienić losy całego Jarnorr. Czy uda im się zjednoczyć klany? Czy odkryją pradawne artefakty, które mogą zmienić losy świata? To od nich zależy, jak potoczy się ta historia.
+
+---
+
+## Ważne linki
+
+- [Klan Khöökh Gazar](klan-khookh-gazar.md)
+- [Klan Shar Khatan](klan-shar-khatan.md)
+- [Erdene Złota Dłoń](erdene-zlota-dlon.md)
+- [Święto Konia](swieto-konia.md)
+- [Zwierzeta Jarnorr](zwierzeta-jarnorr.md)
+
+---
+
+### Życzymy powodzenia na ścieżce przygód!
