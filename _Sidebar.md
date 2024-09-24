@@ -7,6 +7,7 @@
 - **[Scene 1a - spotkanie z Ernede](scene1a.md)**
 - **[Scene 2 - pierwsze spojrzenie na święto konia](scene2.md)**
 - **[Scene 3 - Spotkanie z Księżniczką Azirą An-Nur al’Tharim](Scene3.md)**
+- **[Zahaczka Nik - święto konia - Uciekająca Narzeczona](zahaczka_nik.md)**
 
 ## Geografia / Lokalizacje
 - **[Jarnorr](jarnorr.md)**
