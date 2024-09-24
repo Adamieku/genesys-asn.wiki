@@ -47,3 +47,19 @@ Klan Shar Khatan, choć często postrzegany jako zamknięty i odizolowany, ma is
 - `magia`
 - `matriarchat`
 - `alchemia`
+
+# appenix -> święto konia vs shar khatan vs Kurz
+
+# Klan Shar Khatan (Czarna Królowa)
+
+## Opis
+Obozowisko klanu **Shar Khatan** wygląda na nieprzystępne i pełne tajemnic. Namioty są ciemne, z ciężkimi, czarnymi płachtami zdobionymi czerwonymi symbolami krwi, duchów i mocy natury. Proporce z wizerunkiem czarnej kobiecej postaci unoszącej ręce ku niebu powiewają na wietrze, przywodząc na myśl mroczne rytuały. Obóz ustawiony jest w kształt półksiężyca, z centralnym ogniskiem, które wydaje się płonąć nieco ciemniejszym płomieniem niż normalnie. Atmosfera jest ciężka, a powietrze przesycone jest zapachem kadzideł i ziół używanych w magicznych rytuałach.
+
+## Rutyna
+Obozowisko żyje rytmem rytuałów i praktyk magicznych, a codziennie odbywają się ceremonie przywołania duchów przodków. Każdego wieczoru odbywa się krąg kobiet, które zasiadają wokół ogniska, by odprawiać modlitwy do duchów i natury. **Czarna Noc**, najważniejszy rytuał inicjacyjny młodych kobiet klanu, zbliża się wielkimi krokami – to czas, gdy młode kobiety, takie jak przyszłe szamanki i uzdrowicielki, stają się pełnoprawnymi członkiniami klanu, zyskując pełnię mocy. Zewnętrzni obserwatorzy postrzegają te praktyki jako mroczne, ale dla Shar Khatan są świętością.
+
+## Zwierzyna
+W obozie można spotkać kruki, które towarzyszą kobietom klanu jako duchowe przewodniki. Mają także specjalne konie – czarne, smukłe, o błyszczącej sierści – które uznawane są za święte. Wierzono, że te konie mają duchowy związek z przodkami i potrafią prowadzić jeźdźców ku wizjom i proroczym snom.
+
+## Znaczenie kulturowe i zahaczka dla Kurza
+Kobiety klanu Shar Khatan praktykują różnorodne formy magii, a ich rytuały oparte są na głębokiej duchowości i kontakcie z przodkami. **Kurz** może być zainteresowany poznaniem ich metod, zwłaszcza że niektóre rytuały mogą dotyczyć odkrywania starożytnych przepowiedni i magii wieszczej – podobnie jak w **Diunie**, gdzie pojawia się motyw **Kwizatz Haderach**. Możliwość picia „wody życia”, zyskiwania mocy poprzez trudne rytuały oraz pełnego zrozumienia mocy przodków to coś, co może zaintrygować druidkę Kurza, która szuka swojego miejsca w świecie magii.
