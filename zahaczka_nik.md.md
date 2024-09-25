@@ -1,5 +1,7 @@
 # Uciekająca Narzeczona – Zahaczka dla Nika
 
+**Sarnai**
+
 Na Święcie Konia Nik, który od dawna zmaga się ze swoją dualną tożsamością – ukrywając się jako chłopak, choć urodził się dziewczyną – zwraca na siebie uwagę pewnej młodej dziewczyny z klanu **Kökö Uul**. Dziewczyna, która miała zostać wydana za starca z innego klanu w ramach politycznego układu, pełna strachu i desperacji, obserwuje Nika już od jakiegoś czasu. Nik, ze swoją tajemniczością i siłą, wydaje się jej jedyną nadzieją na ratunek.
 
 Podczas wieczornych obchodów dziewczyna znajduje okazję, aby podejść do Nika w ustronnym miejscu. Wyczuwa jego wrażliwość i rozdarcie, choć nie zna prawdy o jego tożsamości. W chwili szczerości i desperacji, łamiącym się głosem prosi go o pomoc:
