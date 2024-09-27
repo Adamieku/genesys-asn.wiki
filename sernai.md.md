@@ -1,0 +1,26 @@
+# Sernai
+
+![Sernai](file-VTV7obreov1XtiaJg5QfxbqQ)
+
+**Sernai** to młoda dziewczyna ze stepów, marzycielka o delikatnej duszy, której życie zmieniło się w jednej chwili, gdy dowiedziała się o aranżowanym ślubie. Jest piękną, pełną wdzięku postacią, z dużymi, brązowymi oczami i łagodnym uśmiechem. Jej twarz pokrywają subtelne piegi, a włosy okrywa haftowana chusta, którą sama stworzyła.
+
+## Marzenia
+Sernai marzy o dalekich krainach, które zna jedynie z opowieści starszych kobiet klanu. Pragnie zobaczyć miasta, w których błyszczą tysiące latarni, usłyszeć egzotyczne pieśni, a nawet poczuć zapach morskiego powietrza, którego nigdy nie doświadczyła. Najważniejsze jednak są dla niej marzenia o prawdziwej miłości, miłości wolnej od politycznych układów i obowiązków. Sernai wierzy, że pewnego dnia spotka kogoś, kto będzie patrzył na nią nie jak na narzędzie, ale jak na osobę wyjątkową.
+
+## Co Lubi
+- **Śpiew i taniec**: Sernai uwielbia śpiewać, szczególnie gdy jest sama w otoczeniu natury. Jej głos niesie się po stepach, łącząc się z wiatrem i dźwiękami ptaków. Taniec to jej sposób na wyrażenie emocji – tańczy z lekkością, jakby jej stopy nie dotykały ziemi.
+- **Przyroda**: Fascynuje ją step – niekończąca się przestrzeń poruszająca się jak ocean wiatru, dzikie zwierzęta i rośliny skrywające tajemnice. Wzrusza ją piękno natury, szczególnie ptasie śpiewy i narodziny dzikich źrebaków.
+- **Gwiazdy**: Nocne niebo rozświetlone milionami gwiazd jest jej ucieczką. Wierzy, że gdzieś tam, za gwiazdami, kryje się inne życie, może lepsze niż to, które zna.
+  
+## Zdolności
+Sernai ma wyjątkowo zręczne ręce. Zna się na haftowaniu i potrafi tworzyć piękne, misterne wzory, wyrażające jej emocje i sny. Każdy jej haft jest jak opowieść – delikatne kwiaty, ptaki i mityczne stworzenia odzwierciedlają jej wyobrażenia. Jest również dobrą kucharką – kozie gulasze i pieczone placki z ziołami przygotowuje z sercem, czerpiąc radość z prostych, codziennych przyjemności.
+
+## Emocje
+Sernai to postać pełna wrażliwości. Często zamyśla się, zasmuca nad losem, jaki ją czeka, ale jej smutek jest subtelny, ukryty pod maską pogodności. Wzrusza ją piękno przyrody, czasem do łez. Choć wydaje się krucha, wewnątrz nosi siłę, która pozwala jej stawić czoła przeciwnościom. Jest dziewczyną pełną sprzeczności – z jednej strony delikatna, a z drugiej – gotowa do walki o swoje marzenia.
+
+## Codzienność Przed Wiadomością o Ślubie
+Każdy dzień Sernai był spokojny, pełen małych rytuałów, które dawały jej poczucie bezpieczeństwa. Rankiem lubiła spędzać czas na wzgórzach, haftując i pozwalając swojej wyobraźni błądzić. Często śpiewała cicho dla samej siebie, ukryta wśród traw. Wieczorem, gdy zapadała ciemność, siadała przy ognisku, słuchając opowieści starszych i marząc o świecie, którego nigdy nie widziała. Była to spokojna codzienność, którą zburzyła wiadomość o aranżowanym ślubie – od tej chwili jej życie przybrało zupełnie inny kierunek.
+
+---
+
+Sernai to postać pełna kontrastów – delikatna i wrażliwa, ale również odważna i zdeterminowana. Jej marzenia o wolności i miłości towarzyszą jej przez całe życie, a teraz, w obliczu nadchodzącego ślubu, będzie musiała odnaleźć siłę, by stawić czoła losowi.
