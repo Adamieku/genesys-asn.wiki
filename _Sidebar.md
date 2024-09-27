@@ -28,6 +28,7 @@
 - **Krytyczni:**
   - [Azira An-Nur al’Tharim](azira‐an‐nur‐al‐tharim.md)
   - [Erdene Złota Dłoń]('erdene zlota dlon.md')
+  - [Sernai](sernai.md)
 
 
 - **Postacie z Jarnorr**
