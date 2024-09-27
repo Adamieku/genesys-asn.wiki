@@ -1,5 +1,7 @@
 # Sernai
 
+Drobna, delikatna brunetka, włosy trochę za ucho, figlarna grzywka (ale to widać tylko kiedy nie nosi chusty). Wzrost jakieś 165 cm, duże orzechowe oczy, pełne usta, dołeczki kiedy się uśmiecha. Twarz ma okrągłą i pucołowatą, sylwetkę bardzo kobiecą, szerokie biodra, apetyczne krągłości. Wspomnienie Nika miało jasną karnację i “europejski” kształt oczu (imię: Meri). Sernai ma trochę bardziej śniadą skórę i bardziej migdałowe oczy, ale jeśli chodzi o resztę to jest odbiciem Meri, także jeśli chodzi o sposób poruszania się, uśmiech, reakcje i odruchy. Na co dzień spokojna, zrównoważona, rozsądna, ale łatwo ulega emocjom i otwarcie je wyraża. Dobrze też czyta ludzi i ich emocje. Jest niemal zupełnym, przeciwieństwem Nika. 
+
 ![Sernai](https://github.com/user-attachments/assets/01e4c0c8-d7eb-44aa-90e7-e5e9792c4354)
 
 **Sernai** to młoda dziewczyna ze stepów, marzycielka o delikatnej duszy, której życie zmieniło się w jednej chwili, gdy dowiedziała się o aranżowanym ślubie. Jest piękną, pełną wdzięku postacią, z dużymi, brązowymi oczami i łagodnym uśmiechem. Jej twarz pokrywają subtelne piegi, a włosy okrywa haftowana chusta, którą sama stworzyła.
