@@ -1,6 +1,6 @@
 # Sernai
 
-![Sernai](file-VTV7obreov1XtiaJg5QfxbqQ)
+![Sernai](https://github.com/user-attachments/assets/01e4c0c8-d7eb-44aa-90e7-e5e9792c4354)
 
 **Sernai** to młoda dziewczyna ze stepów, marzycielka o delikatnej duszy, której życie zmieniło się w jednej chwili, gdy dowiedziała się o aranżowanym ślubie. Jest piękną, pełną wdzięku postacią, z dużymi, brązowymi oczami i łagodnym uśmiechem. Jej twarz pokrywają subtelne piegi, a włosy okrywa haftowana chusta, którą sama stworzyła.
 
