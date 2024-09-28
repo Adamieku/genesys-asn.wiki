@@ -35,25 +35,10 @@ Sernai to postać pełna kontrastów – delikatna i wrażliwa, ale również od
 
 - **Wygląd**: Tsetseg to kobieta o surowych, wyrazistych rysach, które wyrażają zarówno wewnętrzną siłę, jak i znużenie życiem na stepach. Ma ciemne, krótko obcięte włosy, które zawsze są schludnie spięte, co dodaje jej władczego wyglądu. Jej oczy są koloru zimnego brązu, przenikliwe, które rzadko ukazują ciepło. Ubrana w tradycyjne, proste stroje zrobione z grubych, wytrzymałych materiałów, nosi także symboliczne srebrne ozdoby, które wskazują na jej rolę jako liderki klanu.
 
-- **Historia**: Tsetseg była niegdyś młodą, pełną pasji kobietą, która wzięła na swoje barki obowiązki rodziny po przedwczesnej śmierci swojego męża. Została zmuszona do podjęcia roli przywódczyni w domu i klanie, jednocześnie starając się ochronić swoją córkę, Sernai, przed politycznymi intrygami. W młodości również miała być wydana za mężczyznę z innego klanu, ale jej mąż zginął tragicznie, co sprawiło, że Tsetseg jeszcze mocniej trzyma się tradycji.
-
-- **Charakter**: Jest stanowcza i nieugięta. Dla niej najważniejsze są honor i przetrwanie klanu, co czasami sprawia, że wydaje się zimna i bezlitosna. Kocha swoją córkę, choć nie pokazuje tego wprost. Wierzy, że ślub Sernai, nawet jeśli dla niej trudny, przyniesie korzyści całemu klanowi.
-
-- **Motywacje**: Tsetseg działa z głębokiego poczucia obowiązku wobec klanu. Chce zapewnić przyszłość swojej rodzinie i klanowi, nawet jeśli oznacza to poświęcenie osobistego szczęścia. Wewnątrz jest rozdarta między miłością do córki a ciężarem tradycji. Obawia się, że jeśli pozwoli Sernai zrezygnować z małżeństwa, osłabi pozycję klanu i straci szacunek.
-
 ## Ciotka Sernai – **Bolormaa Kökö Uul**
 
 - **Wygląd**: Bolormaa jest starszą kobietą, o jasnych, szpakowatych włosach splecionych w gruby warkocz, który spada na plecy. Jej twarz jest pokryta zmarszczkami, ale oczy zachowały młodzieńczy blask. Noszona przez nią biżuteria jest mniej symboliczna niż ta, którą nosi Tsetseg, ale wykonana z cennych kamieni i kości, co nadaje jej wygląd wiedźmy szamanki. Jej dłonie są zniszczone od pracy, ale delikatne, co wskazuje na jej doświadczenie w pracy z ziołami i medycyną.
 
-- **Historia**: Bolormaa była zawsze bardziej niezależna i niekonwencjonalna niż jej siostra Tsetseg. Nigdy nie miała męża, poświęciła swoje życie zgłębianiu tajemnic natury i ziół, służąc jako uzdrowicielka w klanie. Jej decyzje często budziły kontrowersje wśród starszych, ale zawsze znajdowała sposób, by osiągnąć swoje cele. Zawsze była blisko Sernai i jest jedną z niewielu osób, które okazują jej prawdziwą troskę.
-
-- **Charakter**: Bolormaa jest ciepła, ale również potrafi być przebiegła i tajemnicza. Często mówi w zagadkach i używa symboliki natury, co sprawia, że ludzie czują się niepewnie w jej obecności. Nie przywiązuje się do tradycji tak mocno jak jej siostra. Bolormaa wierzy, że każdy człowiek powinien podążać za własnym losem, choć jej rady bywają sprzeczne.
-
-- **Motywacje**: Pragnie chronić Sernai, widząc w niej coś więcej niż tylko narzędzie politycznych układów. Chce, aby jej siostrzenica miała wolność wyboru swojego losu, ale rozumie, że w klanie o tak silnych tradycjach będzie to bardzo trudne. Choć wspiera Tsetseg, stara się znaleźć sposób, by Sernai mogła uciec od narzuconego jej ślubu, jeśli rzeczywiście tego pragnie.
-
----
-
-**Relacja między nimi**:  
-Tsetseg i Bolormaa, choć są siostrami, często mają odmienne spojrzenia na życie i decyzje dotyczące rodziny. Tsetseg reprezentuje surową tradycję, podczas gdy Bolormaa wprowadza elementy niezależności i intuicyjnej mądrości. Obie kochają Sernai, ale każda z nich na swój sposób. Ich różnice mogą być zarówno przeszkodą, jak i siłą, gdy chodzi o ochronę rodziny.
+- **Historia**: Bolormaa była zawsze bardziej niezależna i niekonwencjonalna niż jej siostra Tsetseg. Nigdy nie miała męża, poświęciła swoje życie zgłębianiu tajemnic natury i ziół, służąc jako uzdrowicielka w klanie. Jej decyzje często budziły kontrowersje wśród starszych, ale zawsze znajdowała sposób, by osiągnąć swoje cele. 
 
 
