@@ -9,6 +9,7 @@
 - **[Scene 3 - Spotkanie z Księżniczką Azirą An-Nur al’Tharim](Scene3.md)**
 - **[Zahaczka Nik - święto konia - Uciekająca Narzeczona](zahaczka_nik.md)**
 - **[Zahaczka Kurz - MAtka wielebna i proroctwo ](zahaczka_Kurz_Woda_zycia.md)**
+- **[ślub Sernai i Nika](wedding.md)**
 
 ## Geografia / Lokalizacje
 - **[Jarnorr](jarnorr.md)**
