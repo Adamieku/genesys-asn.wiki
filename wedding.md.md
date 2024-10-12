@@ -79,3 +79,38 @@ Ceremonia odbywa się w centralnej części obozu podczas Święta Konia, gdzie 
 
 Po ceremonii nowożeńcy otrzymują błogosławieństwo od starszyzny, a klan rozpoczyna świętowanie. Rytualne tańce i pieśni są hołdem oddanym przodkom oraz nowemu związkowi, który teraz stanowi część historii klanu.
 
+---
+
+Wygląd
+
+Ceremonialny strój Sernai podczas ślubu, zgodny z tradycjami klanu Khöökh Gazar i koczowniczym stylem życia w Jarnorr, odzwierciedla zarówno jej pochodzenie, jak i rolę, jaką odgrywa w kulturze stepowej.
+
+Opis wyglądu Sernai w stroju ślubnym:
+Kolorystyka i materiały: Strój Sernai składa się głównie z błękitnych i srebrnych barw, nawiązujących do nazwy klanu Khöökh Gazar (Niebieska Ziemia) oraz stepowej natury. Błękit symbolizuje niebo i wolność, a srebro – światło księżyca, co wiąże się z nocnym stylem życia koczowników. Jej strój jest wykonany z lekkich, naturalnych materiałów, takich jak wełna aksutów, która jest lekka, miękka i chroni przed chłodem nocnych ceremonii. Jednocześnie błyszczące, srebrne nici symbolizują bogactwo i wysoką pozycję.
+
+Główne elementy stroju:
+
+Tuniko-suknia: Długie, ceremonialne tuniko-suknia z bogatymi haftami, ozdobiona motywami stepowej fauny i symbolami gwiazd. Hafty przedstawiają biegające konie, wilki i ptaki, co symbolizuje wolność, siłę i harmonię z naturą. Tkanina jest lekka, ale zwiewna, opadająca miękko do ziemi.
+Pas z symbolami klanowymi: Szeroki pas, wykonany z ciemniejszego, błyszczącego materiału, ozdobiony srebrnymi klamrami i symbolami klanu Khöökh Gazar. Na pasie wygrawerowane są wzory przypominające wzory wyciosane w kamieniach kurhanów, łącząc tradycję z nowoczesnym rzemiosłem.
+Kaptur z welonem: W zgodzie z koczowniczym stylem, Sernai nosi ceremonialny kaptur, przypominający hijab, który osłania jej głowę i ramiona, z długim, półprzezroczystym welonem z delikatnych koralików i haftowanych gwiazd. Welon spływa z ramion, symbolizując związek z niebem i przodkami.
+Biżuteria:
+
+Naszyjnik z medalionem: Głównym elementem biżuterii jest duży, okrągły medalion, wykonany z błyszczącego metalu, symbolizujący zarówno klan, jak i przodków. Medalion ten zawiera symbole stepów, księżyca i gwiazd, co ma zapewnić Sernai ochronę duchów przodków oraz szczęście w nowym etapie życia.
+Bransolety: Na rękach nosi srebrne bransolety, ozdobione niebieskimi kamieniami, które mają chronić przed złymi duchami i zapewniać dobrobyt w małżeństwie.
+Kolczyki: Duże, okrągłe kolczyki, przedstawiające motywy koni i ognia, symbolizujące płodność, energię i siłę kobiety.
+Zdobienia włosów: Jej długie, ciemne włosy są częściowo upięte w tradycyjne warkocze, a reszta opada swobodnie na plecy. Wplecione w nie są małe, srebrne dzwoneczki, które delikatnie brzęczą przy każdym jej ruchu, symbolizując radość i harmonię. Warkocze są również zdobione kolorowymi tasiemkami w barwach klanu i srebrem.
+
+Dodatki ceremonialne:
+Mocowanie szabli: Na jednym z bioder, w specjalnym ceremonialnym pochwisku, Sernai nosi zdobioną szablę – symbol honoru i odwagi, tradycyjny element stroju weselnego w Jarnorr. Choć nie ma ona pełnić funkcji bojowej, symbolizuje połączenie mocy mężczyzny i kobiety w życiu rodzinnym.
+Czółno na głowie: Wierzchnia część nakrycia głowy, zwana czółnem, ozdobiona jest małymi kawałkami turkusu i jadeitu, symbolami ochrony i duchowego przewodnictwa.
+Makijaż i symbolika:
+Na twarzy Sernai ma delikatnie nałożony naturalny makijaż, skupiający się na podkreśleniu oczu, które mają wyrażać spokój i mądrość. W kącikach oczu delikatnie błyszczą niebieskie akcenty, mające odzwierciedlać połączenie z niebem. Na dłoniach i stopach, zgodnie z tradycją, widnieją ceremonialne malunki henną – symbole ochrony i płodności.
+
+Znaczenie stroju:
+Strój Sernai odzwierciedla jej przynależność do klanu, ale też tęsknotę za wolnością i marzeniami o dalekich krainach. Bogactwo zdobień, lekkość materiałów oraz połączenie tradycji z motywami niebiańskimi nadaje jej wyglądowi wyjątkowy, niemal magiczny charakter.
+
+
+
+
+
+
