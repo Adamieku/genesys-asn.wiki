@@ -63,3 +63,12 @@ W obozie można spotkać kruki, które towarzyszą kobietom klanu jako duchowe p
 
 ## Znaczenie kulturowe i zahaczka dla Kurza
 Kobiety klanu Shar Khatan praktykują różnorodne formy magii, a ich rytuały oparte są na głębokiej duchowości i kontakcie z przodkami. **Kurz** może być zainteresowany poznaniem ich metod, zwłaszcza że niektóre rytuały mogą dotyczyć odkrywania starożytnych przepowiedni i magii wieszczej – podobnie jak w **Diunie**, gdzie pojawia się motyw **Kwizatz Haderach**. Możliwość picia „wody życia”, zyskiwania mocy poprzez trudne rytuały oraz pełnego zrozumienia mocy przodków to coś, co może zaintrygować druidkę Kurza, która szuka swojego miejsca w świecie magii.
+
+---
+
+
+# Dodatkowe aspekty
+
+ - wykorzystanie "kosmicznej" technologi, jakim cudem, na jakich zasadach
+ - czym jest ich woda życia, wiadomo (tzn nie wiadomo ale tak jest), że pozasiemskiego pochodzenia
+
